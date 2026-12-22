@@ -38,6 +38,13 @@ I'm an AI Engineer whose path runs through **applied AI in banking**, **MLOps** 
 
 ---
 
+## 🎓 Education
+
+### Indian Institute of Technology (IIT) Bombay
+`2020 – 2025` · B.Tech + M.Tech, Electrical Engineering
+
+---
+
 <div align="center">
 
 ⭐ *Thanks for stopping by!*
